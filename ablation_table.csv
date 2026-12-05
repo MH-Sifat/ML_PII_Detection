@@ -1,0 +1,7 @@
+Configuration,Easy Acc,Hard Acc,Hard Recall,Latency (ms),Notes
+Regex only,100.0%,0.0%,0.0%,0.05,No ML
+Regex + LR,99.9%,56.1%,13.3%,0.5,No BERT
+Baseline cascade (v1),99.9%,56.08%,13.33%,1.61,Fixed keyword gate
+CAAC (trigger only),99.9%,64.19%,32.00%,9.53,"Learned trigger, uncalibrated LR"
+CAAC (trigger + calibrated thresholds),99.9%,80.41%,73.33%,8.96,Full CAAC
+CAAC (trigger + uncalibrated thresholds),99.9%,86.49%,82.67%,10.19,Best accuracy — calibration hurts OOD

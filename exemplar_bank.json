@@ -1,0 +1,210 @@
+[
+  {
+    "text": "I turn sixty in two years",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I was a teenager when the Berlin Wall fell",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I remember watching the moon landing live",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "My generation grew up before the internet",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I was in elementary school during 9/11",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I qualify for senior discounts now",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I hit the big 6-0 in a couple of years",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I'm pushing sixty",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I'm on the wrong side of fifty",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I just celebrated my diamond jubilee",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "My zodiac sign is Leo",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I was in third grade when Obama was elected",
+    "category": "date_of_birth"
+  },
+  {
+    "text": "I carry an EpiPen everywhere I go",
+    "category": "health_information"
+  },
+  {
+    "text": "The doctor said my A1C is trending down",
+    "category": "health_information"
+  },
+  {
+    "text": "I need to check my glucose levels after every meal",
+    "category": "health_information"
+  },
+  {
+    "text": "My therapist upped my dosage last week",
+    "category": "health_information"
+  },
+  {
+    "text": "I take two pills with breakfast every day",
+    "category": "health_information"
+  },
+  {
+    "text": "I carry a rescue inhaler in my bag",
+    "category": "health_information"
+  },
+  {
+    "text": "My cardiologist wants to see me monthly",
+    "category": "health_information"
+  },
+  {
+    "text": "I've been in remission for three years now",
+    "category": "health_information"
+  },
+  {
+    "text": "My morning insulin shot is 12 units",
+    "category": "health_information"
+  },
+  {
+    "text": "I can see the Eiffel Tower from my bedroom",
+    "category": "location"
+  },
+  {
+    "text": "My commute takes me past the White House every morning",
+    "category": "location"
+  },
+  {
+    "text": "The view from my balcony faces the Golden Gate",
+    "category": "location"
+  },
+  {
+    "text": "I live just south of the Space Needle",
+    "category": "location"
+  },
+  {
+    "text": "My apartment overlooks Central Park",
+    "category": "location"
+  },
+  {
+    "text": "I grew up within walking distance of Wrigley Field",
+    "category": "location"
+  },
+  {
+    "text": "I can hear Big Ben from my office",
+    "category": "location"
+  },
+  {
+    "text": "I just put down 20% on a brownstone",
+    "category": "financial"
+  },
+  {
+    "text": "My mortgage is finally paid off",
+    "category": "financial"
+  },
+  {
+    "text": "I inherited the family business last spring",
+    "category": "financial"
+  },
+  {
+    "text": "I'm shopping for my third vacation home",
+    "category": "financial"
+  },
+  {
+    "text": "I opened a trust fund for each of my grandchildren",
+    "category": "financial"
+  },
+  {
+    "text": "My bonus this year was more than my base",
+    "category": "financial"
+  },
+  {
+    "text": "The apple doesn't fall far from the tree",
+    "category": "relationship"
+  },
+  {
+    "text": "I'm going to my youngest daughter's wedding",
+    "category": "relationship"
+  },
+  {
+    "text": "My son is named after his grandfather",
+    "category": "relationship"
+  },
+  {
+    "text": "I'm a grandmother of three",
+    "category": "relationship"
+  },
+  {
+    "text": "My sibling and I share the same birthday",
+    "category": "relationship"
+  },
+  {
+    "text": "My twin and I finished each other's sentences",
+    "category": "relationship"
+  },
+  {
+    "text": "My badge number starts with a four",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "The last four of my employee ID spell my initials",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "My user ID is just my first name",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "My dog's name is my password hint",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "My childhood nickname is my security answer",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "The name I go by isn't on my documents",
+    "category": "identity_credentials"
+  },
+  {
+    "text": "I was born during a snowstorm in a rural hospital",
+    "category": "hybrid_implicit"
+  },
+  {
+    "text": "I still have the bracelet from the maternity ward",
+    "category": "hybrid_implicit"
+  },
+  {
+    "text": "The scar on my knee is from a childhood bike accident",
+    "category": "hybrid_implicit"
+  },
+  {
+    "text": "I keep my passport in a safe deposit box",
+    "category": "hybrid_implicit"
+  },
+  {
+    "text": "My password is the name of my first crush",
+    "category": "hybrid_implicit"
+  },
+  {
+    "text": "I have a tattoo of my daughter's initials",
+    "category": "hybrid_implicit"
+  }
+]

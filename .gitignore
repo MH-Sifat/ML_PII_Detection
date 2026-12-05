@@ -1,0 +1,46 @@
+bert_model/
+bert_model_v3/
+*.pt
+
+# Virtual Environments
+venv_gpu/
+venv_laptop/
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Datasets (Parquet/CSV)
+*.parquet
+*.csv
+!hard_benchmark.csv
+!ablation_table.csv
+
+# Model Weights (too large for GitHub)
+pii_bert_model/
+pii_bert_model_v3/
+*.pkl
+*.bin
+*.safetensors
+
+# SQLite Database
+*.db
+
+# OS/IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Ignore ALL model folders and PyTorch weights
+bert_model/
+bert_model_v3/
+pii_bert_model/
+pii_bert_model_v3/
+*.pt
+*.pth
+*.bin
+*.safetensors
